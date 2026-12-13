@@ -1,48 +1,45 @@
 ---
 layout: post
-title: "Qué es un condominio en Santa Cruz (y qué no es)"
-description: "En Santa Cruz un condominio no es lo mismo que una torre. Hay cerrados con casas, hay torres con expensas, y hay dúplex con patio. Fijate qué estás comprando."
+title: "¿Qué es un condominio en Santa Cruz? ¿Siempre hay expensas?"
+description: "Qué se comparte en un condominio, qué cubren las expensas y qué preguntar si no hay cuota mensual. Un ejemplo de dúplex en La Guardia, Santa Cruz."
 permalink: /blog/que-es-un-condominio-en-santa-cruz/
 date_label: 4 de septiembre de 2026
+last_modified_at: 2026-12-13
+cta_text: "Consultá qué incluye cada unidad de Guapurú y cuánto cuesta el parqueo opcional."
+cta_whatsapp: https://wa.me/59177363153?text=Hola%2C%20%C2%BFme%20pas%C3%A1s%20el%20dossier%20de%20Guapur%C3%BA%3F%20Quiero%20saber%20qu%C3%A9%20incluye%20la%20unidad%2C%20c%C3%B3mo%20se%20organiza%20el%20mantenimiento%20y%20cu%C3%A1nto%20cuesta%20el%20parqueo.
 faq:
-  - q: "¿Qué es un condominio en Santa Cruz?"
-    a: "Un conjunto de viviendas. Preguntá qué se comparte y si hay expensas. Puede ser de casas, de departamentos en torre, o de dúplex con patio. El aviso tiene que decir el producto, no solo condominio."
-  - q: "¿Condominio y torre son lo mismo?"
-    a: "No. La torre es un edificio de departamentos. En un condominio, los servicios y los gastos dependen del conjunto. Adentro puede haber torre, casa o dúplex."
-  - q: "¿Qué mirar en las expensas de un condominio?"
-    a: "Qué cubren (seguridad, pileta, jardín, agua de áreas comunes) y si el parqueo va aparte. Pedí el monto actual, no el del render."
-  - q: "¿Conviene un condominio para el primer departamento?"
-    a: "Depende de la unidad, de los gastos y de quién se ocupa del mantenimiento. No si el producto adentro no te sirve: una torre sin patio no se arregla por decir condominio."
+  - q: "¿Condominio y departamento son lo mismo?"
+    a: "No. El departamento es una vivienda y el condominio es el conjunto del que forma parte."
+  - q: "¿Qué incluyen las expensas?"
+    a: "Depende del proyecto. Pueden cubrir limpieza, seguridad y mantenimiento de espacios compartidos."
+  - q: "¿Hay expensas en el Condominio Guapurú?"
+    a: "No hay expensas ni está prevista la formación de un consorcio."
+  - q: "¿Cómo comparo dos avisos?"
+    a: "Separá el costo de compra, incluido el parqueo si lo necesitás, de los gastos mensuales de servicios y expensas."
 ---
 
-En Santa Cruz, "condominio" aparece en la mitad de los avisos. No te dice el producto. Tampoco te dice si vas a pagar expensas ni quién se ocupa del mantenimiento. Adentro puede haber casas, departamentos en torre, o un [dúplex](/blog/que-es-un-duplex-en-santa-cruz/) de dos plantas con patio.
+En los avisos de Santa Cruz, un condominio es un conjunto de viviendas con espacios o servicios compartidos. Puede tener casas, departamentos en torre o dúplex. **No todos cobran expensas mensuales.** Para saber cuánto te va a costar vivir ahí, preguntá qué se comparte y quién paga cada cosa.
 
-## Qué sí es
+## ¿Condominio y departamento son lo mismo?
 
-Un condominio es un conjunto de viviendas. En algunos hay seguridad, pileta, churrasquera o salón. Antes de reservar, preguntá qué espacios son tuyos, cuáles se comparten y cómo se pagan los arreglos.
+El departamento es la vivienda que vas a ocupar. El condominio es el conjunto del que forma parte. Por eso, cuando veas “departamento en condominio”, todavía te falta saber si está en una sola planta, si tiene balcón o patio y por dónde entrás.
 
-Por eso se busca "condominio santa cruz": la gente busca el marco. El error es parar ahí. Tenés que saber qué unidad estás mirando.
+Imaginá dos avisos de dos dormitorios. En uno, salís del ascensor, abrís la puerta y tenés todo en un piso. En el otro, la sala da al patio y subís una escalera para llegar a los dormitorios. Los dos pueden estar en condominio.
 
-## Qué no es
+## ¿Qué incluyen las expensas?
 
-No es sinónimo de torre. Equipetrol está lleno de torres en condominio: gym, pileta, depto en un piso. Eso es un producto.
+Depende del conjunto. Pueden cubrir la limpieza del ingreso, el cuidado del jardín, el mantenimiento del ascensor o la seguridad. Si hay pileta o churrasquera, preguntá cómo se mantienen y si usarlas tiene algún cargo aparte.
 
-No es sinónimo de casa. En Urubó y otros lados venden casas en condominio cerrado: terreno, jardín, otro presupuesto.
+Pedí el último detalle de gastos de una unidad parecida a la que estás mirando. Si todavía no se entregó, preguntá qué montos están confirmados y cuáles son estimaciones. Anotá qué servicios vas a pagar por tu cuenta para no contarlos dos veces.
 
-No es sinónimo de dúplex. Un dúplex puede estar en condominio y seguir siendo dos plantas con patio propio. El condominio no te regala el patio. La tipología sí.
+## ¿Qué significa “sin expensas”?
 
-## Torre, casa o dúplex
+En el [Condominio Guapurú](/#faq), en el km 12 de la Doble Vía a La Guardia, municipio de La Guardia, no hay expensas ni está prevista la formación de un consorcio. Las unidades son [dúplex de dos plantas](/blog/que-es-un-duplex-en-santa-cruz/) con 50 m² construidos, dos dormitorios y dos baños. El patio propio se suma a esa superficie. El parqueo es opcional.
 
-Si el aviso dice solo "condominio", pedí el plano. ¿Un piso? ¿Dos plantas? ¿Patio o balcón? ¿Parqueo incluido?
+Que no haya una cuota mensual no significa que cualquier arreglo sea gratis. Hay una pregunta concreta que vale la pena hacer en la visita: si mañana se rompe la puerta de ingreso, ¿quién llama a la persona que la arregla y cómo se paga?
 
-Las torres del 5to al 7mo anillo sobre la Doble vía a La Guardia suelen ser departamento en un piso, con expensas de edificio. En avisos, un 2 dormitorios de ese tramo anda cerca de 75 a 80 mil. Eso está en [cuánto cuesta un departamento en Santa Cruz](/blog/cuanto-cuesta-un-departamento-en-santa-cruz/).
+## ¿Cómo comparo dos avisos?
 
-Un dúplex en condominio, más afuera, cambia el uso: menos anillo, más planta. El Condominio Guapurú es eso: dos dormitorios, dos baños, kitchenette y patio. No hay expensas ni está prevista la formación de un consorcio. Entrega llave en mano en diciembre de 2026. El precio se consulta por WhatsApp. No es una torre de Equipetrol con otro nombre.
+Para [comparar precios de departamentos](/blog/cuanto-cuesta-un-departamento-en-santa-cruz/), anotá en una línea lo que pagás al comprar: precio de la unidad y parqueo, si lo necesitás y se cobra aparte. En otra, lo que pagás cada mes: expensas y servicios que no estén incluidos.
 
-## Qué mirar en el aviso
-
-Expensas: si las hay, preguntá cuánto se paga y qué incluyen. Seguridad, jardín, pileta, agua de áreas comunes. Si el número del render no coincide con el de la administración, pedí el actual.
-
-Parqueo: si va aparte. Tipo de cambio del precio. Y el producto: torre, casa o dúplex.
-
-No compares un dúplex de preventa con un 2 dormitorios de torre porque los dos digan condominio. Pedí el dossier y mirá en qué unidad estás parado.
+Después mirá el uso que le vas a dar. Si querés salir a tomar mate al patio sin compartirlo, pedí que te muestren ese patio. Una foto del jardín del conjunto no te dice si vas a poder salir ahí desde tu sala.

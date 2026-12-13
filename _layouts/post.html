@@ -12,7 +12,7 @@
         "description": {{ page.description | jsonify }},
         "inLanguage": "es-BO",
         "datePublished": "{{ page.date | date: '%Y-%m-%d' }}",
-        "dateModified": "{{ page.date | date: '%Y-%m-%d' }}",
+        "dateModified": "{{ page.last_modified_at | default: page.date | date: '%Y-%m-%d' }}",
         "mainEntityOfPage": "{{ page.url | absolute_url }}",
         "image": "{% if page.image %}{{ page.image | absolute_url }}{% else %}{{ site.url }}/assets/images/guapuru/material-arquitecto-08.jpg{% endif %}",
         "author": { "@type": "Organization", "name": "Mi Primer Depto", "url": "{{ site.url }}/" },
@@ -67,7 +67,7 @@
           {% when 11 %}{% assign month = "noviembre" %}
           {% when 12 %}{% assign month = "diciembre" %}
         {% endcase %}
-        <p class="meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% if page.date_label %}{{ page.date_label }}{% else %}{{ day }} de {{ month }} de {{ year }}{% endif %}</time></p>
+        <p class="meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% if page.date_label %}{{ page.date_label }}{% else %}{{ day }} de {{ month }} de {{ year }}{% endif %}</time>{% if page.last_modified_at %} · Actualizado el <time datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: "%d/%m/%Y" }}</time>{% endif %}</p>
         {% if page.image and page.hide_cover != true %}
         <figure class="note-cover">
           {% if page.image_webp %}
