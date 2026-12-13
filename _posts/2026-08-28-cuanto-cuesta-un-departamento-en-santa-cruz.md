@@ -31,7 +31,7 @@ Con 35 mil no compras el 2 dormitorios de Equipetrol. Comprás otra cosa.
 
 [AEVivienda](https://eldeber.com.bo/economia/aevivienda-oferta-departamentos-sociales-us-17-529-santa-cruz-cochabamba_1777229499){:target="_blank" rel="noopener"} publica departamentos sociales entre 17.529 y 34 mil dólares (abril 2026). Hay que no tener vivienda ni terreno, no haber sido beneficiado antes, y calificar para crédito hipotecario. En Santa Cruz están en Alto de Cotoca, Patujú (Satélite Norte) y urbanización Papa Francisco, carretera a Warnes. Es un programa del Estado, no una preventa privada.
 
-Un dúplex de dos plantas, dos dormitorios, dos baños y patio propio también se ofrece por fuera de Equipetrol y de AEVivienda. Queda más lejos que el 3º anillo. El Condominio Guapurú, en la Doble vía La Guardia km 12, es ese producto: entrega llave en mano a un mes de tu reserva. El precio se consulta por WhatsApp.
+Un dúplex de dos plantas, dos dormitorios, dos baños y patio propio también se ofrece por fuera de Equipetrol y de AEVivienda. Queda más lejos que el 3º anillo. El Condominio Guapurú, en la Doble vía La Guardia km 12, es ese producto: entrega llave en mano en diciembre de 2026. El precio se consulta por WhatsApp.
 
 Con 35 mil a veces alcanza un lote. Es tierra, no techo.
 

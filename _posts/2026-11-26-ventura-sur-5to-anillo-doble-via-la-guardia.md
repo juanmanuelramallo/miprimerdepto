@@ -22,7 +22,7 @@ faq:
   - q: "¿Ya se puede ir o todavía no inauguró?"
     a: "Desde el 9 o 10 de noviembre de 2026 se puede entrar y recorrer. La inauguración oficial es el sábado 28 de noviembre de 2026. Varios locales todavía se están terminando y van a ir abriendo de a poco."
   - q: "¿Conviene comprar un dúplex en el km 12 porque está el mall?"
-    a: "El mall queda en la misma avenida, en el camino a la ciudad, no al lado. El km 12 sigue siendo La Guardia, otro municipio. No promete que el depto se revalorice. Si te sirve un dúplex con patio y la entrega a un mes de la reserva, pedí el dossier y consultá el precio."
+    a: "El mall queda en la misma avenida, en el camino a la ciudad, no al lado. El km 12 sigue siendo La Guardia, otro municipio. No promete que el depto se revalorice. Si te sirve un dúplex con patio y la entrega en diciembre de 2026, pedí el dossier y consultá el precio."
 ---
 
 Ventura Sur, el centro comercial nuevo del Grupo Daher, está en el 5to anillo y la Doble vía a La Guardia, todavía en Santa Cruz de la Sierra. El km 12, Urbanización Nueva Esperanza, ya es Municipio de La Guardia: misma avenida, más adelante, unos 8 km, alrededor de 8 a 10 minutos sin tráfico. No es el Ventura Mall del 4to anillo. Las puertas están abiertas desde el 9 o 10 de noviembre de 2026. La inauguración oficial es el sábado 28 de noviembre, y varios locales siguen terminándose.
@@ -62,6 +62,6 @@ El grupo anunció más de 200.000 metros cuadrados construidos y más de 400.000
 
 Cambia el corredor. En el 5to anillo de la misma Doble vía hay un centro comercial grande, en el camino a la ciudad. No cambia el municipio. El km 12 sigue siendo La Guardia. Un [dúplex](/blog/que-es-un-duplex-en-santa-cruz/) en Nueva Esperanza no queda al lado del mall. Queda en la misma avenida, más adelante.
 
-El Condominio Guapurú es ese producto: dos plantas, patio propio, entrega llave en mano a un mes de tu reserva. No hay expensas: no hay consorcio ni hace falta uno. El precio se consulta por WhatsApp, con el dossier.
+El Condominio Guapurú es ese producto: dos plantas, patio propio, entrega llave en mano en diciembre de 2026. No hay expensas ni está prevista la formación de un consorcio. El precio se consulta por WhatsApp, con el dossier.
 
 Pedí el dossier y consultá el precio. Fijate plantas, patio y disponibilidad.

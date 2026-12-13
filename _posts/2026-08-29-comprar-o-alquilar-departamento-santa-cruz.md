@@ -31,7 +31,7 @@ Conviene mirarlo si querés dejar de alquilar, te importa un patio más que un g
 
 Un [dúplex](/blog/que-es-un-duplex-en-santa-cruz/) de dos plantas con patio propio no es una casa ni un penthouse. Abajo, el día. Arriba, la noche. La escalera es tuya. No está en el palier.
 
-El Condominio Guapurú, en la Doble vía La Guardia km 12, es ese producto: dos dormitorios, dos baños, kitchenette y patio. Entrega llave en mano a un mes de tu reserva. El precio se consulta por WhatsApp. No arregla la distancia. Arregla el uso del espacio y que el pago deje de ser renta.
+El Condominio Guapurú, en la Doble vía La Guardia km 12, es ese producto: dos dormitorios, dos baños, kitchenette y patio. Entrega llave en mano en diciembre de 2026. El precio se consulta por WhatsApp. No arregla la distancia. Arregla el uso del espacio y que el pago deje de ser renta.
 
 ## Cuándo seguir alquilando
 
