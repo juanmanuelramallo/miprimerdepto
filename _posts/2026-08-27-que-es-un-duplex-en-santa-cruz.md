@@ -22,18 +22,11 @@ Un departamento dúplex es una vivienda distribuida en dos plantas que se conect
 
 ## ¿Cómo se reparten los ambientes?
 
-En Guapurú, en el municipio de La Guardia, cada dúplex tiene **50 m² construidos en dos plantas**. El patio propio no está incluido en esos 50 m². Abajo están la sala, la kitchenette, un baño y la salida al patio. Arriba hay dos dormitorios y otro baño.
+En Guapurú, en el municipio de La Guardia, cada dúplex tiene **50 m² construidos en dos plantas**. El patio propio no está incluido en esos 50 m².
 
-<div class="floor-plans">
-  <figure>
-    <img src="/assets/images/dibujo3-corte-planta-baja.jpeg" alt="Sala, kitchenette, baño y acceso al patio de los dúplex" loading="lazy" width="1125" height="754">
-    <figcaption>Planta baja de Guapurú. Corte ilustrativo.</figcaption>
-  </figure>
-  <figure>
-    <img src="/assets/images/dibujo4-corte-primer-piso.jpeg" alt="Dos dormitorios y un baño por dúplex" loading="lazy" width="1065" height="752">
-    <figcaption>Planta alta de Guapurú. Corte ilustrativo.</figcaption>
-  </figure>
-</div>
+**Planta baja:** sala, kitchenette, baño y salida directa al patio.
+
+**Planta alta:** dos dormitorios y un baño.
 
 ## ¿Es lo mismo que una casa de dos pisos?
 
