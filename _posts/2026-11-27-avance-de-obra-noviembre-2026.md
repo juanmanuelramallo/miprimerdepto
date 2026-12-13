@@ -11,8 +11,6 @@ image_webp: /assets/images/blog/avance-de-obra-noviembre-2026-fachada.webp
 hide_cover: true
 image_alt: "Fachada de dos plantas con rejas negras y un trabajador junto al ingreso central de Guapurú"
 subtitle: "En noviembre ya estaban instaladas las rejas y la mesada de la kitchenette. El patio ya tenía piso. Todavía faltaban pintura y terminaciones."
-robots: noindex, nofollow
-sitemap: false
 cta_text: "Pedí el dossier por WhatsApp para comparar los planos con las fotos y consultar qué unidades quedan disponibles."
 cta_whatsapp: "https://wa.me/59177363153?text=Hola%2C%20vi%20las%20fotos%20de%20obra%20de%20Guapur%C3%BA.%20Quiero%20el%20dossier%20con%20los%20planos%20y%20la%20disponibilidad."
 photos:
