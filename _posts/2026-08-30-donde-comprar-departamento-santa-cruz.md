@@ -25,7 +25,7 @@ InfoCasas pone “Doble vía La Guardia” a esas torres. Radial 17½. Eso es ci
 
 Km 12 no está en esa etiqueta. Ahí lo que te alcanza no es el depto de 80 mil. Es un [dúplex](/blog/que-es-un-duplex-en-santa-cruz/) de dos plantas, con patio, en un conjunto más chico.
 
-Misma avenida. Más adelante. Otro municipio. El Condominio Guapurú es eso: dos dormitorios, dos baños, kitchenette y patio. Entrega llave en mano a un mes de tu reserva. El precio se consulta por WhatsApp. No arregla la distancia. Arregla que no te vendan km 12 como si fuera Las Palmas.
+Misma avenida. Más adelante. Otro municipio. El Condominio Guapurú es eso: dos dormitorios, dos baños, kitchenette y patio. Entrega llave en mano en diciembre de 2026. El precio se consulta por WhatsApp. No arregla la distancia. Arregla que no te vendan km 12 como si fuera Las Palmas.
 
 ## El sur
 

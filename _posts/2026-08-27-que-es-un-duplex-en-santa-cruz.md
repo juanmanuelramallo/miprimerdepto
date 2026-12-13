@@ -23,7 +23,7 @@ Un dúplex de primer techo es un departamento. Tiene dos plantas adentro de tu u
 
 No es un penthouse. Los penthouse dúplex de Equipetrol son el último piso de una torre, con pileta, gym y precio de torre. Un dúplex de primer techo no vive de las amenidades del edificio. Vive del patio.
 
-No es una casa. No hay jardín enorme ni tres dormitorios. Hay patio, dos plantas y expensas de condominio.
+No es una casa. No hay jardín enorme ni tres dormitorios. Hay patio y dos plantas. Las expensas dependen del proyecto. En Guapurú no hay expensas ni está prevista la formación de un consorcio.
 
 ## ¿La escalera molesta?
 
