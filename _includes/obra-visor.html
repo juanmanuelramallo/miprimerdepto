@@ -1,0 +1,61 @@
+<dialog class="obra-visor" aria-label="Fotos de obra de Guapurú">
+  <form method="dialog">
+    <button aria-label="Cerrar galería" autofocus>×</button>
+  </form>
+  <img alt="">
+  <div class="obra-controles">
+    <button type="button" aria-label="Foto anterior">←</button>
+    <span aria-live="polite" aria-atomic="true"></span>
+    <button type="button" aria-label="Foto siguiente">→</button>
+  </div>
+</dialog>
+<script>
+(() => {
+  const viewer = document.querySelector('.obra-visor');
+  if (!viewer.showModal) return;
+  const photos = [...document.querySelectorAll('.obra-foto')];
+  const image = viewer.querySelector('img');
+  const caption = viewer.querySelector('[aria-live]');
+  const [prev, next] = viewer.querySelectorAll('.obra-controles button');
+  let current = 0;
+
+  function show(index) {
+    current = (index + photos.length) % photos.length;
+    const photo = photos[current];
+    image.src = photo.href;
+    image.alt = photo.querySelector('img').alt;
+    caption.textContent = photo.querySelector('.obra-label').textContent;
+  }
+
+  photos.forEach((photo, index) => {
+    photo.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      show(index);
+      viewer.showModal();
+    });
+  });
+  prev.onclick = () => show(current - 1);
+  next.onclick = () => show(current + 1);
+  viewer.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') prev.click();
+    if (event.key === 'ArrowRight') next.click();
+  });
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer) viewer.close();
+  });
+
+  let start;
+  image.addEventListener('touchstart', event => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, {passive:true});
+  image.addEventListener('touchend', event => {
+    if (!start || window.visualViewport?.scale > 1) return;
+    const end = event.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(end.clientY - start.clientY)) {
+      show(current + (dx < 0 ? 1 : -1));
+    }
+  });
+})();
+</script>

@@ -1,0 +1,16 @@
+<div class="obra-fotos{% if include.portrait %} obra-mixta{% endif %}{% if include.count == 1 %} obra-portada{% endif %}">
+  {% for photo in page.photos offset:include.start limit:include.count %}
+    {% assign number = include.start | plus: forloop.index %}
+    {% assign path = '/assets/images/blog/avance-de-obra-noviembre-2026-' | append: photo.file %}
+    <a href="{{ path }}.jpg" class="obra-foto{% if photo.portrait %} obra-vertical{% endif %}" aria-label="Ampliar foto {{ number }}: {{ photo.name }}">
+      <picture>
+        <source type="image/webp" srcset="{{ path }}.webp">
+        <img src="{{ path }}.jpg" alt="{{ photo.alt | default: page.image_alt | escape }}"
+          {% if photo.portrait %}width="1200" height="1600"{% else %}width="1600" height="1200"{% endif %}
+          {% if number == 1 %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+      </picture>
+      <span class="obra-label"><small>0{{ number }} / 0{{ page.photos.size }}</small> {{ photo.name }}</span>
+      <span class="obra-expand" aria-hidden="true">↗</span>
+    </a>
+  {% endfor %}
+</div>
