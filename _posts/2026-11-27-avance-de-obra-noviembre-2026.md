@@ -1,112 +1,83 @@
 ---
 layout: post
-title: "¿Cómo viene el avance de obra de un departamento en Santa Cruz en noviembre?"
-description: "En noviembre de 2026, el avance de obra de Condominio Guapurú se ve en la fachada, el ingreso, el pasillo, la planta baja, la escalera y un dormitorio. Son dúplex en el Km 12 de la Doble vía a La Guardia, en el municipio de La Guardia. Todavía es obra en curso."
+title: "¿Cómo van los dúplex de Guapurú?"
+seo_title: "Avance de obra de un departamento en Guapurú, Santa Cruz | Noviembre 2026"
+description: "Avance de obra de noviembre de 2026 en Guapurú, La Guardia, Santa Cruz. Siete fotos desde la fachada hasta el patio y los dormitorios del dúplex."
 permalink: /blog/avance-de-obra-noviembre-2026/
 date: 2026-11-27
 date_label: 27 de noviembre de 2026
 image: /assets/images/blog/avance-de-obra-noviembre-2026-fachada.jpg
 image_webp: /assets/images/blog/avance-de-obra-noviembre-2026-fachada.webp
 hide_cover: true
-image_alt: "Fachada de dos plantas del Condominio Guapurú en obra, con reja negra, ingreso central y un trabajador junto al portón"
-subtitle: "Seis fotos de noviembre en Condominio Guapurú, un dúplex en el Km 12 de la Doble vía a La Guardia."
+image_alt: "Fachada de dos plantas con rejas negras y un trabajador junto al ingreso central de Guapurú"
+subtitle: "En noviembre ya estaban instaladas las rejas y la mesada de la kitchenette. El patio ya tenía piso. Todavía faltaban pintura y terminaciones."
 robots: noindex, nofollow
 sitemap: false
-cta_text: "Si querés conocer los dúplex, escribinos y pedí el dossier por WhatsApp."
-cta_whatsapp: "https://wa.me/59177363153?text=Hola%2C%20quiero%20recibir%20el%20dossier%2C%20planos%20y%20disponibilidad%20de%20Mi%20Primer%20Depto"
+cta_text: "Pedí el dossier por WhatsApp para comparar los planos con las fotos y consultar qué unidades quedan disponibles."
+cta_whatsapp: "https://wa.me/59177363153?text=Hola%2C%20vi%20las%20fotos%20de%20obra%20de%20Guapur%C3%BA.%20Quiero%20el%20dossier%20con%20los%20planos%20y%20la%20disponibilidad."
+photos:
+  - name: Fachada
+    file: fachada
+  - name: Ingreso
+    file: ingreso
+    alt: "Portal de hormigón y reja peatonal con un trabajador al otro lado"
+  - name: Pasillo
+    file: pasillo
+    alt: "Pasillo con entradas a ambos lados y un andamio amarillo al fondo"
+  - name: Kitchenette
+    file: planta-baja
+    alt: "Mesada con pileta junto a la ventana y abertura hacia la sala"
+  - name: Patio propio
+    file: patio
+    alt: "Patio a cielo abierto con piso símil madera y una franja de piedras junto al muro"
+  - name: Escalera
+    file: escalera
+    portrait: true
+    alt: "Gradas que giran hacia la planta alta, con una baranda metálica negra"
+  - name: Dormitorio
+    file: dormitorio
+    alt: "Dormitorio con ventana, puerta de madera abierta y un caballete en el ambiente de al lado"
 faq:
-  - q: "¿Cómo viene el avance de obra en noviembre?"
-    a: "Se ve la fachada de dos plantas, el ingreso, el pasillo, la planta baja, la escalera y un dormitorio. Todavía es obra en curso."
+  - q: "¿Las fotos muestran un dúplex terminado?"
+    a: "No. Son fotos de la obra en noviembre de 2026, antes de la entrega. Todavía se trabajaba en la pintura y las terminaciones."
   - q: "¿Dónde queda el Condominio Guapurú?"
-    a: "En el Km 12 de la Doble vía a La Guardia, en el municipio de La Guardia. No es Santa Cruz de la Sierra. Son dúplex de dos plantas, con patio propio."
-  - q: "¿Ya está terminado?"
-    a: "No. Sigue en obra. La entrega es llave en mano, a un mes de la reserva."
+    a: "En la urbanización Nueva Esperanza, km 12 de la Doble vía a La Guardia, municipio de La Guardia, departamento de Santa Cruz."
+  - q: "¿Cuándo se entregan los dúplex?"
+    a: "La entrega llave en mano está prevista para diciembre de 2026. El precio de preventa rige para reservas hasta el 31 de diciembre de 2026 inclusive."
   - q: "¿Hay expensas en Guapurú?"
-    a: "Hay 0 expensas mensuales. Solo en caso de gastos extraordinarios."
-  - q: "¿Qué incluye cada dúplex?"
-    a: "Patio, tanque de agua exclusivo, gas natural, calefones y preinstalación de aire acondicionado en todos los ambientes. Hay dos cenitales, por donde ventilan los baños, y un ventiluz sobre la escalera. También desagüe para el lavarropas, con un recolector de aguas jabonosas y cámaras filtrantes. Canaletas y bajantes pluviales, conectados a una red exclusiva."
-  - q: "¿Cómo se pide el dossier?"
-    a: "Escribinos por WhatsApp y pedí el dossier. Ahí están las plantas, el patio y la disponibilidad."
+    a: "No hay expensas ni está prevista la formación de un consorcio."
 ---
 
-En noviembre de 2026 se puede ver el avance de obra de un departamento en Santa Cruz hacia La Guardia: la fachada, el ingreso, el pasillo, la planta baja, la escalera y un dormitorio. Todavía es obra en curso.
+{% include obra-fotos.html start=0 count=1 %}
 
-Las fotos son del Condominio Guapurú, en el Km 12 de la Doble vía a La Guardia, en el municipio de La Guardia. Son [dúplex](/blog/que-es-un-duplex-en-santa-cruz/) de dos plantas, con patio propio. Hay 0 expensas mensuales. Solo en caso de gastos extraordinarios. La entrega es llave en mano, a un mes de la reserva.
+## De la calle a la puerta del dúplex
 
-Cada dúplex tiene patio, tanque de agua exclusivo, gas natural, calefones y preinstalación de aire acondicionado en todos los ambientes. Hay dos cenitales, por donde ventilan los baños, y un ventiluz sobre la escalera. También tiene desagüe para el lavarropas, con un recolector de aguas jabonosas y cámaras filtrantes. Tiene canaletas y bajantes pluviales, conectados a una red exclusiva.
+El Condominio Guapurú queda en la urbanización Nueva Esperanza, en el km 12 de la Doble vía a La Guardia. Es el municipio de La Guardia, en el departamento de Santa Cruz.
 
-## Fachada
+Fijate en la puerta angosta que está al medio de la fachada. Por ahí entrás a pie. Si seguís de frente, llegás al pasillo que da a las puertas de los dúplex. En la foto del pasillo se alcanza a ver una escalera detrás de una de esas puertas. Ya estás mirando adentro de una unidad.
 
-La primera foto es la fachada. Se ve el volumen de dos plantas, la reja negra y el ingreso al centro. Hay un trabajador junto al portón. El revoque y la pintura siguen en proceso. No es un render.
+{% include obra-fotos.html start=1 count=2 %}
 
-<figure class="note-cover">
-  <picture>
-    <source type="image/webp" srcset="/assets/images/blog/avance-de-obra-noviembre-2026-fachada.webp">
-    <img src="/assets/images/blog/avance-de-obra-noviembre-2026-fachada.jpg" alt="Fachada de dos plantas del Condominio Guapurú en obra, con reja negra, ingreso central y un trabajador junto al portón" width="1600" height="1200">
-  </picture>
-  <figcaption>Fachada de Condominio Guapurú en noviembre de 2026.</figcaption>
-</figure>
+## ¿Cómo se conectan la sala, la kitchenette y el patio?
 
-## Ingreso
+En planta baja, la kitchenette se abre a la sala. La pileta ya estaba colocada en la mesada y, justo al lado, hay una ventana. Por encima del revestimiento todavía faltaba emparejar la pared.
 
-Pasás el portón y queda el ingreso: un portal de hormigón, la reja interior y el corredor hacia adentro. La obra está activa.
+Desde la planta baja salís directo al patio. Es propio de cada dúplex. El piso símil madera llega hasta una franja de piedras junto al muro. En la pared del fondo todavía quedaba una parte sin pintar.
 
-<figure class="note-cover">
-  <picture>
-    <source type="image/webp" srcset="/assets/images/blog/avance-de-obra-noviembre-2026-ingreso.webp">
-    <img src="/assets/images/blog/avance-de-obra-noviembre-2026-ingreso.jpg" alt="Ingreso en obra del dúplex: portal de hormigón, reja interior y un trabajador que entra con un balde" width="1600" height="1200" loading="lazy">
-  </picture>
-  <figcaption>El ingreso, con la obra en marcha.</figcaption>
-</figure>
+{% include obra-fotos.html start=3 count=2 %}
 
-## Pasillo
+## ¿Qué hay arriba?
 
-El pasillo cruza y abre hacia el fondo, al aire. Se ve un muro, un andamio y vegetación atrás. A los costados están los huecos de las puertas. Hay herramientas en el piso. Todavía no está terminado: es el recorrido de la unidad, en obra.
+La escalera da una vuelta antes de llegar a los dos dormitorios y al baño completo. El otro baño queda abajo. Si recibís visitas, no hace falta que suban a la planta de los dormitorios.
 
-<figure class="note-cover">
-  <picture>
-    <source type="image/webp" srcset="/assets/images/blog/avance-de-obra-noviembre-2026-pasillo.webp">
-    <img src="/assets/images/blog/avance-de-obra-noviembre-2026-pasillo.jpg" alt="Pasillo en obra que abre hacia el fondo, con andamio amarillo, una escoba y los huecos de las puertas a los costados" width="1600" height="1200" loading="lazy">
-  </picture>
-  <figcaption>El pasillo, hacia el fondo de la unidad.</figcaption>
-</figure>
+En la última foto, mirá por la puerta abierta: todavía hay un caballete del otro lado. La puerta, la manija y la ventana ya estaban puestas, pero el trabajo seguía.
 
-## Planta baja
+{% include obra-fotos.html start=5 count=2 portrait=true %}
 
-Abajo está el día. En esta foto se ve la kitchenette, con mesada y pileta bajo una ventana, y la abertura al ambiente de estar. Falta terminación, pero ya se lee el uso: cocinar, estar, mirar afuera.
+## Lo que no se ve en las fotos
 
-<figure class="note-cover">
-  <picture>
-    <source type="image/webp" srcset="/assets/images/blog/avance-de-obra-noviembre-2026-planta-baja.webp">
-    <img src="/assets/images/blog/avance-de-obra-noviembre-2026-planta-baja.jpg" alt="Planta baja en obra: kitchenette con mesada y pileta bajo una ventana, y abertura al ambiente de estar" width="1600" height="1200" loading="lazy">
-  </picture>
-  <figcaption>La planta baja: kitchenette, ventana y el ambiente de estar.</figcaption>
-</figure>
+Si estás comparando [departamentos de dos plantas](/blog/que-es-un-duplex-en-santa-cruz/), preguntá también por las instalaciones. Cada dúplex de Guapurú tiene tanque de agua exclusivo, gas natural, calefones y preinstalación de aire acondicionado en todos los ambientes. Los baños ventilan por dos aberturas cenitales y sobre la escalera hay un ventiluz.
 
-## Escalera
+El desagüe del lavarropas cuenta con un recolector de aguas jabonosas y cámaras filtrantes. El agua de lluvia va por canaletas y bajantes conectadas a una red exclusiva.
 
-La escalera es de la unidad. Sube con baranda metálica, todavía sin la terminación final. Sobre la escalera hay un ventiluz. En un [dúplex](/blog/que-es-un-duplex-en-santa-cruz/), esa escalera separa el día de abajo de los dormitorios de arriba.
-
-<figure class="note-cover is-portrait">
-  <picture>
-    <source type="image/webp" srcset="/assets/images/blog/avance-de-obra-noviembre-2026-escalera.webp">
-    <img src="/assets/images/blog/avance-de-obra-noviembre-2026-escalera.jpg" alt="Escalera de la unidad en obra, con gradas de hormigón y baranda metálica, vista desde abajo" width="1200" height="1600" loading="lazy">
-  </picture>
-  <figcaption>La escalera que une las dos plantas.</figcaption>
-</figure>
-
-## Dormitorio
-
-Arriba, un dormitorio con ventana hacia afuera y la puerta de madera abierta hacia el otro ambiente. Hay un caballete: se sigue trabajando. Es una habitación en obra, no una foto de catálogo.
-
-<figure class="note-cover">
-  <picture>
-    <source type="image/webp" srcset="/assets/images/blog/avance-de-obra-noviembre-2026-dormitorio.webp">
-    <img src="/assets/images/blog/avance-de-obra-noviembre-2026-dormitorio.jpg" alt="Dormitorio en obra con puerta de madera abierta, ventana al exterior y un caballete en el ambiente de atrás" width="1600" height="1200" loading="lazy">
-  </picture>
-  <figcaption>Un dormitorio, todavía en obra.</figcaption>
-</figure>
-
-Esto no es un depto entregado. Es el avance de noviembre. El km 12 es La Guardia, no Santa Cruz de la Sierra. En la misma Doble vía, más hacia la ciudad, está [Ventura Sur, en el 5to anillo](/blog/ventura-sur-5to-anillo-doble-via-la-guardia/). No está al lado. Queda en el camino.
-
-Si querés conocer los dúplex, escribinos y pedí el dossier. Fijate plantas, patio y disponibilidad.
+Las fotos registran la obra en noviembre de 2026, antes de la entrega. La [entrega llave en mano](/#precio) está prevista para diciembre de 2026. El precio de preventa rige para reservas hasta el 31 de diciembre de 2026 inclusive. No hay expensas ni está prevista la formación de un consorcio.

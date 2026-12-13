@@ -121,9 +121,12 @@
           {% endif %}
           {% if p_obra %}
           <a class="card" href="{{ p_obra.url }}">
-            <span class="tag">Obra</span>
+            <picture class="obra-thumb">
+              <source type="image/webp" srcset="{{ p_obra.image_webp }}">
+              <img src="{{ p_obra.image }}" alt="" loading="lazy" width="1600" height="1200">
+            </picture>
+            <span class="tag">Avance de obra · {{ p_obra.photos.size }} fotos</span>
             <h3>{{ p_obra.title }}</h3>
-            <p>{{ p_obra.description }}</p>
             <span class="meta">{% if p_obra.date_label %}{{ p_obra.date_label }}{% else %}{{ p_obra.date | date: "%d/%m/%Y" }}{% endif %}</span>
           </a>
           {% endif %}

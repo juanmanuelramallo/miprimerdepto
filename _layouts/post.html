@@ -47,7 +47,7 @@
   <main class="page">
     <div class="wrap">
       <article class="note">
-        <p class="kicker">Notas</p>
+        <p class="kicker">{% if page.photos %}Avance de obra · Noviembre 2026{% else %}Notas{% endif %}</p>
         <h1>{{ page.title }}</h1>
         {% if page.subtitle %}<p class="lead">{{ page.subtitle }}</p>{% endif %}
         {% assign day = page.date | date: "%d" | plus: 0 %}
@@ -100,5 +100,6 @@
     </div>
   </main>
   {% include blog-footer.html %}
+  {% if page.photos %}{% include obra-visor.html %}{% endif %}
 </body>
 </html>
